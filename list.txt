@@ -266,6 +266,7 @@ reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/
 # /games
 
 # places
+reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/southindia_"]
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/indonesia"]
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/Netherlands"]
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/assam"]
@@ -563,6 +564,7 @@ x.com##article:has([data-testid="tweetText"]:has-text(/\bICE\b/))
 # social
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/PASTE_SUBREDDIT_HERE"]
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/PASTE_SUBREDDIT_HERE"]
+reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/IndiaVibes"]
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/Bumble"]
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/ps5india"]
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/AnneHathaway"]
