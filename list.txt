@@ -269,6 +269,7 @@ reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/
 # /games
 
 # places
+reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/sanantonio"]
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/southindia_"]
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/indonesia"]
 reddit.com##shreddit-app:not([pagetype="community"]) shreddit-post[permalink^="/r/Netherlands"]
